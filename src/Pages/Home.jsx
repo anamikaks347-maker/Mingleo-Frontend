@@ -177,12 +177,7 @@ function Home() {
                                 <FaArrowRight />
                             </Link>
 
-                            <Link
-                                to="/auth"
-                                className="rounded-full border border-[#F7F0E5]/40 px-8 py-4 font-semibold text-[#F7F0E5] transition hover:border-[#C76532] hover:bg-[#C76532]/10"
-                            >
-                                Join Mingleo
-                            </Link>
+                
 
                         </div>
 
